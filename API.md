@@ -55,3 +55,34 @@ Implement these methods on your sketch instance (or pass them to `create` inside
 * `CANVAS` Enumeration for the Canvas `type`
 * `WEB_GL` Enumeration for the WebGL `type`
 * `DOM` Enumeration for the DOM `type`
+
+## Global Properties
+
+These are safely mixed into the window object, so can be accessed easily, e.g: `sin( TWO_PI )`
+
+### Methods
+
+* `random` Accepts single values, ranges and Arrays, e.g: `random( 10, 20 )` or `random( colours )`
+
+### Math Constants
+
+* `PI`
+* `TWO_PI`
+* `HALF_PI`
+* `QUATER_PI`
+
+### Math functions
+
+* `sin`
+* `cos`
+* `tan`
+* `pow`
+* `exp`
+* `min`
+* `max`
+* `sqrt`
+* `atan`
+* `atan2`
+* `ceil`
+* `round`
+* `floor`
