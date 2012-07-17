@@ -58,7 +58,7 @@ Implement these methods on your sketch instance (or pass them to `create` inside
 
 ## Global Properties
 
-These are safely mixed into the window object for quick access, e.g: `sin( TWO_PI )`
+These are safely mixed into the window object for quick access, e.g: `sin( random( TWO_PI ) )`
 
 ### Methods
 
