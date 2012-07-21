@@ -6,6 +6,7 @@ Passed to the `Sketch.create` method.
 * `autostart` Default: `true` Otherwise call `start()`
 * `autoclear` Default: `true` Whether to clear the context before each call to `draw`. Otherwise call `clear()`
 * `container` Default: `document.body` Where to put the sketch context
+* `interval` Default: `1` The update / draw interval (1 == 60fps, 2 == 30fps etc)
 * `type` Default `Sketch.CANVAS` Possible values: `Sketch.CANVAS`, `Sketch.WEB_GL` and `Sketch.DOM`
 
 ## Class Methods
