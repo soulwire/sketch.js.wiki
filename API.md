@@ -71,7 +71,7 @@ These are safely mixed into the window object for quick access, e.g: `sin( rando
 * `PI`
 * `TWO_PI`
 * `HALF_PI`
-* `QUATER_PI`
+* `QUARTER_PI`
 
 ### Math functions
 
