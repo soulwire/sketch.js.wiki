@@ -66,4 +66,4 @@ All keys are ennumerted and common function keys are mapped to constants.
 
 If you modify the source and want to produce your own build, install [UglifyJS](https://github.com/mishoo/UglifyJS) with CLI then run the following command from the sketch.js directory.
 
-	uglifyjs -o js/sketch.min.js js/sketch.js
+	uglifyjs -cmo js/sketch.min.js js/sketch.js
