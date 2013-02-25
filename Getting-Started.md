@@ -15,9 +15,9 @@ Or if you prefer the syntax, you can also pass all the methods you want to use d
 	Sketch.create({
 
 		draw: function() {
-			ctx.beginPath();
-			ctx.arc( random( ctx.width ), random( ctx.height ), 10, 0, TWO_PI );
-			ctx.fill();
+			this.beginPath();
+			this.arc( random( this.width ), random( this.height ), 10, 0, TWO_PI );
+			this.fill();
 		}
 
 	});
