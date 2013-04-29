@@ -5,6 +5,7 @@ Passed to the `Sketch.create` method.
 * `fullscreen` Default: `true`
 * `autostart` Default: `true` Otherwise call `start()`
 * `autoclear` Default: `true` Whether to clear the context before each call to `draw`. Otherwise call `clear()`
+* `autopause` Default: `true` Whether to pause the animation on window blur and resume on focus
 * `container` Default: `document.body` Where to put the sketch context
 * `interval` Default: `1` The update / draw interval (`2` will update every 2 frames, etc)
 * `type` Default `Sketch.CANVAS` Possible values: `Sketch.CANVAS`, `Sketch.WEB_GL` and `Sketch.DOM`
