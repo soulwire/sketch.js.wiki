@@ -73,8 +73,8 @@ These are safely mixed into the window object for quick access, e.g: `sin( rando
 ### Methods
 
 * `random` Accepts single values, ranges and Arrays, e.g: `random( 10, 20 )` or `random( colours )`
-* `lerp( min, max, amount )` Interpolate between `min` and `max` by the factor `amount`
-* `map( num, minA, maxA, minB, maxB )` Map `num` from the range `minA`/`maxA` to the range `minB`/`maxB`
+* `lerp` Arguments: `min` `max` `amount`. Interpolate between `min` and `max` by the factor `amount`
+* `map` Arguments: `num` `minA` `maxA` `minB` `maxB`. Map `num` from the range `minA`/`maxA` to the range `minB`/`maxB`
 
 ### Math Constants
 
