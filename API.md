@@ -62,7 +62,7 @@ Implement these methods on your sketch instance (or pass them to `create` inside
 ## Constants
 
 * `CANVAS` Enumeration for the Canvas `type`
-* `WEB_GL` Enumeration for the WebGL `type`
+* `WEBGL` Enumeration for the WebGL `type`
 * `DOM` Enumeration for the DOM `type`
 * `instances` A list of all current Sketch instances
 
