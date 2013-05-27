@@ -8,17 +8,23 @@ Passed to the `Sketch.create` method.
 * `autopause` Default: `true` Whether to pause the animation on window blur and resume on focus
 * `container` Default: `document.body` Where to put the sketch context
 * `interval` Default: `1` The update / draw interval (`2` will update every 2 frames, etc)
+* `globals` Default: `true` Add global properties and methods to the `window`
+* `retina` Default: `false` Resize for best appearance on retina displays. Can be slow due to so many pixels!
 * `type` Default `Sketch.CANVAS` Possible values: `Sketch.CANVAS`, `Sketch.WEB_GL` and `Sketch.DOM`
 
 ## Class Methods
 
 * `create` Creates and returns a new sketch. Arguments: `options` Optional hash including any number of the above options
+* `augment` Augments an existing context, giving it sketch properties and functionality. This is called internally by `create` once a new context is created. Arguments: `context` The context to augment
+* `install` Installs sketch globals into the context provided. This is called internally by `create` on `self` unless the `globals` flag is set to `false`. Arguments: `context` The context to install globals into
 
 ## Instance Methods
 
 * `start`
 * `stop`
+* `toggle`
 * `clear`
+* `destroy`
 
 ## Overridable Instance Methods
 
@@ -58,14 +64,17 @@ Implement these methods on your sketch instance (or pass them to `create` inside
 * `CANVAS` Enumeration for the Canvas `type`
 * `WEB_GL` Enumeration for the WebGL `type`
 * `DOM` Enumeration for the DOM `type`
+* `instances` A list of all current Sketch instances
 
 ## Global Properties
 
-These are safely mixed into the window object for quick access, e.g: `sin( random( TWO_PI ) )`
+These are safely mixed into the window object for quick access, e.g: `sin( random( TWO_PI ) )`. You can prevent this happening by passing `globals:false` when calling `create` and/or add this properties to any object yourself by calling `Sketch.install( context )`
 
 ### Methods
 
 * `random` Accepts single values, ranges and Arrays, e.g: `random( 10, 20 )` or `random( colours )`
+* `lerp( min, max, amount )` Interpolate between `min` and `max` by the factor `amount`
+* `map( num, minA, maxA, minB, maxB )` Map `num` from the range `minA`/`maxA` to the range `minB`/`maxB`
 
 ### Math Constants
 
@@ -73,19 +82,30 @@ These are safely mixed into the window object for quick access, e.g: `sin( rando
 * `TWO_PI`
 * `HALF_PI`
 * `QUARTER_PI`
+* `E`
+* `LN10`
+* `LN2`
+* `LOG2E`
+* `LOG10E`
+* `SQRT1_2`
+* `SQRT2`
 
 ### Math functions
 
-* `sin`
-* `cos`
-* `tan`
-* `pow`
-* `exp`
-* `min`
-* `max`
-* `sqrt`
+* `abs`
+* `acos`
+* `asin`
 * `atan`
-* `atan2`
 * `ceil`
-* `round`
+* `cos`
+* `exp`
 * `floor`
+* `log`
+* `round`
+* `sin`
+* `sqrt`
+* `tan`
+* `atan2`
+* `pow`
+* `max`
+* `min`
