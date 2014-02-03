@@ -2,7 +2,7 @@
 
 Passed to the `Sketch.create` method.
 
-* `fullscreen` Default: `true`
+* `fullscreen` Default: `true`; when `false`, you can pass `width: 500, height: 500` to specify a size.
 * `autostart` Default: `true` Otherwise call `start()`
 * `autoclear` Default: `true` Whether to clear the context before each call to `draw`. Otherwise call `clear()`
 * `autopause` Default: `true` Whether to pause the animation on window blur and resume on focus
