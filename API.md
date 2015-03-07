@@ -48,7 +48,7 @@ Implement these methods on your sketch instance (or pass them to `create` inside
 
 ## Instance Properties
 
-* `mouse` Contains `x`, `y`, `ox`, `oy`, `dy` and `dy`, representing the mouse or primary touch.
+* `mouse` Contains `x`, `y`, `ox`, `oy`, `dx` and `dy`, representing the mouse or primary touch.
 * `touches` List of current touches with same structure as `mouse`. On the desktop, the 0th element represents the mouse.
 * `dragging` Whether the mouse is down / the user is dragging
 * `running` Whether the animation loop is running (modified by the `start` and `stop` methods)
