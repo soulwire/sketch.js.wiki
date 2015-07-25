@@ -55,7 +55,7 @@ Previous `x` and `y` values (`ox` and `oy`) and the deltas (`dx` and `dy`) are a
 		ctx.lineTo( e.x, e.y ); // or ctx.mouse.x, ctx.mouse.y
 	}
 
-All keys are ennumerted and common function keys are mapped to constants.
+All keys are enumerated and common function keys are mapped to constants.
 
 	ctx.keydown = function() {
 		if ( ctx.keys.SPACE ) ctx.reset();
