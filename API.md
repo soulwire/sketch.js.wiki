@@ -11,6 +11,7 @@ Passed to the `Sketch.create` method.
 * `globals` Default: `true` Add global properties and methods to the `window`
 * `retina` Default: `false` Resize for best appearance on retina displays. Can be slow due to so many pixels!
 * `type` Default `Sketch.CANVAS` Possible values: `Sketch.CANVAS`, `Sketch.WEB_GL` and `Sketch.DOM`
+* `eventTarget` If you want Sketch to bind mouse events to an element other than the Sketch canvas, you can specify that element here
 
 ## Class Methods
 
