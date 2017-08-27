@@ -1,4 +1,4 @@
-###A Basic Example
+### A Basic Example
 
 If you’ve used libraries like [Processing](http://processing.org/) and [Open Frameworks](http://www.openframeworks.cc/) before, __sketch.js__ will be especially quick to get going with. You can simply hook onto methods like `setup`, `draw` and `mousemove` to start playing:
 
@@ -22,7 +22,7 @@ Or if you prefer the syntax, you can also pass all the methods you want to use d
 
 	});
 
-###Events
+### Events
 
 Mouse, touch and keyboard events are augmented for convenience and certain properties are also stored in the sketch for when you need them outside event handlers.
 
@@ -62,6 +62,6 @@ All keys are enumerated and common function keys are mapped to constants.
 		if ( ctx.keys.C ) ctx.clear();
 	}
 
-###Build
+### Build
 
 If you modify the source and want to produce your own build, just run `npm build` (after `npm install` if you hadn't already done that.)
