@@ -3,7 +3,7 @@
  * created: 21 December 2018
  * d-day: 24 December ðŸŽ‰
  * 
- * https://hilmizul.github.io/bday
+ * https://zahirashh.github.io/bday
  */
 
 var mobils = [];
@@ -11,8 +11,8 @@ var balloons = [];
 var total = 12;
 var font;
 var foto, bgStatic;
-var txt = "HAPPY BIRTHDAY";
-var name = "TO ME";
+var txt = "HAPPY SWEET SEVENTEEN";
+var name = "SHOFIA QOTRUNADA";
 var sfxPop;
 
 function preload() {
