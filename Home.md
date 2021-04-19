@@ -1,3 +1,4 @@
+```js
 /*
  * b'day card
  * created: 21 December 2018
@@ -88,3 +89,4 @@ function keyPressed() {
 		}
 	}
 }
+```
